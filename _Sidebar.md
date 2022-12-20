@@ -1,6 +1,6 @@
 # 1. 🏠 홈
 
-[홈으로 바로 가기](https://github.com/nalsae/Piece-Plan/wiki)
+[홈으로 바로 가기](https://github.com/33-1-3/33-1-3/wiki)
 
 # 2. ☕ 데일리 스크럼
 
