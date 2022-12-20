@@ -31,6 +31,8 @@
 <details>
 <summary>📌 2주차</summary>
 
+<br>
+
 [12월 5일]()
 
 [12월 6일]()
@@ -50,6 +52,8 @@
 <details>
 <summary>📌 3주차</summary>
 
+<br>
+
 [12월 12일]()
 
 [12월 13일]()
@@ -68,6 +72,8 @@
 
 <details>
 <summary>📌 4주차</summary>
+
+<br>
 
 [12월 19일]()
 
