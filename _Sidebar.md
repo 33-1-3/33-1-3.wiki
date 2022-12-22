@@ -16,7 +16,7 @@
 
 [11월 29일](https://github.com/33-1-3/33-1-3/wiki/11%EC%9B%94-29%EC%9D%BC)
 
-[11월 30일]()
+[11월 30일](https://github.com/33-1-3/33-1-3/wiki/11%EC%9B%94-30%EC%9D%BC)
 
 [12월 1일](https://github.com/33-1-3/33-1-3/wiki/12%EC%9B%94-1%EC%9D%BC)
 
